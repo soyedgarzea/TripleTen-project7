@@ -5,6 +5,12 @@ This project is a simple Streamlit application for exploring a dataset of used c
 - A histogram of vehicle odometer values
 - A scatter plot comparing odometer and price
 
+## Live App
+
+The deployed application is available on Render:
+
+https://tripleten-project7.onrender.com
+
 ## Requirements
 
 - Python 3
@@ -20,7 +26,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-## Run the App
+## Run the App Locally
 
 Start the Streamlit server with:
 
