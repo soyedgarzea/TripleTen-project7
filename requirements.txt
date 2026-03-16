@@ -1,3 +1,4 @@
 pandas
 streamlit
 plotly
+nbformat>=4.2.0
